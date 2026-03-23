@@ -11,7 +11,7 @@ class Snake:
         else:
             self.i = len(history) - 2 # if there isn't a segment, however, add a new one just before the head
         self.x, self.y = history[self.i][0], history[self.i][1] # take the coordinates from the history of the head
-        self.render = pygame.image.load('eating_apple_thingy/thingybody.png') # load a ssegment
+        self.render = pygame.image.load('./thingybody.png') # load a ssegment
         screen.blit(self.render, (self.x, self.y)) # and render it on the screen
         grid[self.x//50][self.y//50] = "b" # sign it's area on the grid as a part of the body
         body.append(self) # add it to the body for updating later
@@ -32,13 +32,13 @@ pygame.display.set_caption("Eating Apples Thingy") # caption
 
 grid = [[0 for _ in range(height//50)] for _ in range(width//50)] # make a grid
 
-head = pygame.image.load('eating_apple_thingy/thingyhead.png') # the head of the player image
-bodytexture = pygame.image.load('eating_apple_thingy/thingybody.png') # the body of the player image
-losingScreen = pygame.image.load('eating_apple_thingy/youlostscreen.png') # the screen that appears when one loses, aka when you bite your self or hit the wall
-winningScreen = pygame.image.load('eating_apple_thingy/winningscreen.png') # the screen that appears when one wins, you can adjust the winning condition on line :149
+head = pygame.image.load('./thingyhead.png') # the head of the player image
+bodytexture = pygame.image.load('./thingybody.png') # the body of the player image
+losingScreen = pygame.image.load('./youlostscreen.png') # the screen that appears when one loses, aka when you bite your self or hit the wall
+winningScreen = pygame.image.load('./winningscreen.png') # the screen that appears when one wins, you can adjust the winning condition on line :149
 
 
-apple = pygame.image.load('eating_apple_thingy/apple.png') # the apple texture
+apple = pygame.image.load('./apple.png') # the apple texture
 apple_XandY = [None, None] # the apple, later on, coordinates on the grid
 
 
